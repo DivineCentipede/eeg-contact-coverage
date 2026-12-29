@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+type: dataset
+message: Please cite this dataset if you use the accompanying files. The BibTeX and RIS
+  files cite the accompanying engineering note.
+title: 'Five missing contacts on a 64-site grid: a census of 376,992 spatial patterns'
+authors:
+- family-names: Bradshaw-Williams
+  given-names: Kahi
+  affiliation: Phanes Neurotechnology
+date-released: '2026-12-29'
+version: '1.0'
+url: https://phanesneuro.tech/research/eeg-missing-contact-coverage
+abstract: An 8 × 8 grid has 36 interior sites. Keeping the outer ring intact, we enumerated
+  all 376,992 ways to remove five interior sites. Each missing site was scored by the
+  number of retained sites immediately above, below, left and right. The data give the
+  joint distribution of the total number of links and the smallest neighbour count. A
+  line and a cross each leave 59 sites and 12 links. Only the cross leaves a site without
+  a retained side neighbour. Exactly 16 patterns have this property. Three CSV files provide
+  grid coordinates, worked examples and the full frequency table. A Python script regenerates
+  and checks the tables offline. The geometry is hypothetical. These counts cannot be
+  used to estimate headset performance, signal quality or contact failure rates.
+keywords:
+- electroencephalography
+- spatial sampling
+- missing data
+- contact coverage
+- synthetic data
+- reproducible research
+repository-code: https://github.com/DivineCentipede/eeg-contact-coverage

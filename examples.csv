@@ -1,0 +1,4 @@
+pattern,missing_sites,retained,links,min_retained_neighbours,max_nearest_distance_pitches,min_retained_neighbours_with_diagonals
+dispersed,C3 E3 D4 C5 E5,59,20,4,1,4
+line,B4 C4 D4 E4 F4,59,12,2,1,6
+cross,D3 C4 D4 E4 D5,59,12,0,1.41421356,4
